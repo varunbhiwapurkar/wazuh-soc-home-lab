@@ -34,7 +34,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 |---|---|---|
 | 1 | Deploy the Wazuh server | Complete |
 | 2 | Connect agents and Sysmon | Complete |
-| 3 | Generate and read telemetry | Not started |
+| 3 | Generate and read telemetry | Complete |
 | 4 | Build the SOC dashboard | Not started |
 | 5 | File Integrity Monitoring and rules | Not started |
 | 6 | Active response | Not started |
@@ -44,6 +44,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 
 - [Part 1 – Deploy the Wazuh server](docs/part-1-deployment.md)
 - [Part 2 – Connect agents and Sysmon](docs/part-2-agents.md)
+- [Part 3 – Generate and read telemetry](docs/part-3-telemetry.md)
 
 ## Version notes
 
