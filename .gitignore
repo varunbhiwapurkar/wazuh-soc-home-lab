@@ -1,0 +1,40 @@
+# Credentials and private material
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdb
+*.pass
+*.password
+.env
+.env.*
+secrets/
+credentials/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Virtual machine and disk images
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vmx
+*.vmsd
+*.vmem
