@@ -36,7 +36,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 | 2 | Connect agents and Sysmon | Complete |
 | 3 | Generate and read telemetry | Complete |
 | 4 | Build the SOC dashboard | Complete |
-| 5 | File Integrity Monitoring and rules | Not started |
+| 5 | File Integrity Monitoring and rules | Complete |
 | 6 | Active response | Not started |
 | 7 | Security investigation | Not started |
 
@@ -46,6 +46,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 - [Part 2 – Connect agents and Sysmon](docs/part-2-agents.md)
 - [Part 3 – Generate and read telemetry](docs/part-3-telemetry.md)
 - [Part 4 – Build the SOC dashboard](docs/part-4-dashboard.md)
+- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)
 
 ## Version notes
 
