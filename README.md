@@ -38,7 +38,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 | 4 | Build the SOC dashboard | Complete |
 | 5 | File Integrity Monitoring and rules | Complete |
 | 6 | Active response | Partially complete – hands-on exercise completed; final custom rule and end-to-end response test pending |
-| 7 | Security investigation | Not started |
+| 7 | Security investigation and reporting | Complete (documented using lab investigation evidence; evidence limitations noted) |
 
 ## Documentation
 
@@ -46,7 +46,41 @@ The lab is being developed incrementally. Each stage records the environment, co
 - [Part 2 – Connect agents and Sysmon](docs/part-2-agents.md)
 - [Part 3 – Generate and read telemetry](docs/part-3-telemetry.md)
 - [Part 4 – Build the SOC dashboard](docs/part-4-dashboard.md)
-- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)\n- [Part 6 – Active response](docs/part-6-active-response.md)
+- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)\n- [Part 6 – Active response](docs/part-6-active-response.md)\n- [Part 7 – Security investigation and reporting](docs/part-7-investigation.md)
+
+## SOC lab workflow
+
+The diagram below summarises the end-to-end telemetry and investigation flow implemented in this lab. The Active Response branch is shown as a conceptual path; the final custom rule and rule-triggered response validation remain pending (see [Part 6](docs/part-6-active-response.md)).
+
+```mermaid
+flowchart TD
+    A["SOC lab endpoints"] --> B["Windows 10"]
+    A --> C["Ubuntu Linux"]
+    B --> D["Windows Security events"]
+    B --> E["Sysmon telemetry"]
+    C --> F["SSH and journald events"]
+    C --> G["System and FIM telemetry"]
+    D --> H["Wazuh Windows agent"]
+    E --> H
+    F --> I["Wazuh Linux agent"]
+    G --> I
+    H --> J["Wazuh Manager"]
+    I --> J
+    J --> K["Event decoding and rule evaluation"]
+    K --> L["Wazuh Indexer"]
+    L --> M["Wazuh Dashboard / Discover"]
+    M --> N["SOC analyst triage"]
+    N --> O{"Suspicious activity?"}
+    O -->|"No"| P["Document or close"]
+    O -->|"Yes"| Q["Investigate and correlate"]
+    Q --> R["Build timeline and identify entities"]
+    R --> S["Assess impact and severity"]
+    S --> T["Document findings and recommendations"]
+    T --> U["Validate and close"]
+    S -.-> V["Active Response path"]
+    V -.-> W["Rule-triggered action"]
+    W -.-> X["Verify response"]
+```
 
 ## Version notes
 
