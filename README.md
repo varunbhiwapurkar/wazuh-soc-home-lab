@@ -46,7 +46,9 @@ The lab is being developed incrementally. Each stage records the environment, co
 - [Part 2 – Connect agents and Sysmon](docs/part-2-agents.md)
 - [Part 3 – Generate and read telemetry](docs/part-3-telemetry.md)
 - [Part 4 – Build the SOC dashboard](docs/part-4-dashboard.md)
-- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)\n- [Part 6 – Active response](docs/part-6-active-response.md)\n- [Part 7 – Security investigation and reporting](docs/part-7-investigation.md)
+- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)
+- [Part 6 – Active response](docs/part-6-active-response.md)
+- [Part 7 – Security investigation and reporting](docs/part-7-investigation.md)
 
 ## SOC lab workflow
 
