@@ -23,7 +23,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 | Wazuh components | Manager, Indexer, Dashboard |
 | VM memory | 8 GB |
 | VM CPU | 2 vCPUs |
-| VM disk | 20 GB |
+| VM disk | 40 GB (expanded from 20 GB; Ubuntu root filesystem approximately 38 GB) |
 | Network interface | `ens33` |
 | IPv4 assignment | DHCP |
 | Initial observed IPv4 address | `192.168.216.132` (may change because DHCP is enabled) |
@@ -37,7 +37,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 | 3 | Generate and read telemetry | Complete |
 | 4 | Build the SOC dashboard | Complete |
 | 5 | File Integrity Monitoring and rules | Complete |
-| 6 | Active response | Not started |
+| 6 | Active response | Partially complete – hands-on exercise completed; final custom rule and end-to-end response test pending |
 | 7 | Security investigation | Not started |
 
 ## Documentation
@@ -46,7 +46,7 @@ The lab is being developed incrementally. Each stage records the environment, co
 - [Part 2 – Connect agents and Sysmon](docs/part-2-agents.md)
 - [Part 3 – Generate and read telemetry](docs/part-3-telemetry.md)
 - [Part 4 – Build the SOC dashboard](docs/part-4-dashboard.md)
-- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)
+- [Part 5 – File Integrity Monitoring and rules](docs/part-5-fim-and-rules.md)\n- [Part 6 – Active response](docs/part-6-active-response.md)
 
 ## Version notes
 
